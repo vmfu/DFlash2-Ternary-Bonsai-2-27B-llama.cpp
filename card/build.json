@@ -1,0 +1,144 @@
+{
+ "release": {
+  "repo": "ARRANCORE/DFlash2-Ternary-Bonsai-2-27B-llama.cpp",
+  "owner": "ARRANCORE",
+  "stem": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-",
+  "stage_dir": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp",
+  "base_model": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+  "base_model_relation": "adapter",
+  "license": "apache-2.0",
+  "github": "https://github.com/vmfu/DFlash2-Ternary-Bonsai-2-27B-llama.cpp",
+  "cards": [
+   {
+    "file": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+    "local": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+    "sha256": "57028c641137c82c05fc32c4a38e47ec0f1fcde992154bfc508780aa82f380fc",
+    "size": 2023573248,
+    "message": "Add compact draft card: Q2_K embedding, Q6_K head on a reduced draft vocabulary (recommended)"
+   },
+   {
+    "file": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+    "local": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+    "sha256": "1b2cff108c98059678d748f2f946177820aac3b492e47ebab9fc027e090b3b22",
+    "size": 2950837984,
+    "message": "Add draft card with Q4_K embedding and Q6_K head tables (full vocabulary)"
+   }
+  ],
+  "files": [
+   {
+    "src": "README.md",
+    "dst": "README.md",
+    "message": "Add model card"
+   },
+   {
+    "src": "NOTICE.txt",
+    "dst": "NOTICE.txt",
+    "message": "Add notice with upstream attribution"
+   },
+   {
+    "src": "LICENSE",
+    "dst": "LICENSE",
+    "message": "Add Apache-2.0 license"
+   },
+   {
+    "src": "problem.svg",
+    "dst": "diagrams/problem.svg",
+    "message": "Add diagram image: the Hub does not render Mermaid"
+   },
+   {
+    "src": "pipeline.svg",
+    "dst": "diagrams/pipeline.svg",
+    "message": "Add build pipeline image: the Hub does not render Mermaid"
+   }
+  ],
+  "needles": [
+   "Tokens per verification round",
+   "What takes memory",
+   "Which targets need this card",
+   "Tested with",
+   "on llama.cpp and its forks",
+   "57028c641137c82c",
+   "1b2cff108c980596"
+  ]
+ },
+ "builds": [
+  {
+   "out": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+   "sha256": "1b2cff108c98059678d748f2f946177820aac3b492e47ebab9fc027e090b3b22",
+   "size": 2950837984,
+   "trunk": "Ternary-Bonsai-2-27B-Q2_0.gguf",
+   "body": "Qwen3.8-27B-DFlash2-Q4_K_M-tier1.gguf",
+   "body_quant": null,
+   "emb_type": "Q4_K",
+   "head_type": "Q6_K",
+   "d2t": null,
+   "d2t_rows": null,
+   "prism": {
+    "round_trip_cos_mean": 1.0000000181479014,
+    "round_trip_cos_min": 0.9999998369143581,
+    "block": 1024,
+    "version": 1,
+    "tied": false,
+    "signs_plus": 2481,
+    "signs_minus": 2639,
+    "a2b_cos_mean": 0.9999999996280381,
+    "a2b_cos_min": 0.9999999187743772
+   },
+   "a3": {
+    "token_embd.weight": {
+     "cos_mean": 0.997170663784779,
+     "cos_min": 0.9945750810728631,
+     "type": "Q4_K",
+     "bytes_per_row": 2880
+    },
+    "output.weight": {
+     "cos_mean": 0.9998419420554411,
+     "cos_min": 0.9996728064002541,
+     "type": "Q6_K",
+     "bytes_per_row": 4200
+    }
+   },
+   "body_sha256": "6f985b5c4beebd7bf93b95ffda3c076cccdfcf024db1ea5b2ffbbefb876afab1",
+   "quantize": "llama-quantize.exe",
+   "kept_f32": "bonsai2_f32.gguf",
+   "from_f32": null,
+   "trunk_sha256": null,
+   "seconds": 1616.0
+  },
+  {
+   "out": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+   "sha256": "57028c641137c82c05fc32c4a38e47ec0f1fcde992154bfc508780aa82f380fc",
+   "size": 2023573248,
+   "trunk": "Ternary-Bonsai-2-27B-Q2_0.gguf",
+   "body": "Qwen3.8-27B-DFlash2-Q4_K_M-tier1.gguf",
+   "body_quant": null,
+   "emb_type": "Q2_K",
+   "head_type": "Q6_K",
+   "d2t": "d2t_dv98304.npy",
+   "d2t_rows": 98304,
+   "prism": {
+    "skipped": "f32 fast path"
+   },
+   "a3": {
+    "token_embd.weight": {
+     "cos_mean": 0.9550132118080236,
+     "cos_min": 0.9311023192912102,
+     "type": "Q2_K",
+     "bytes_per_row": 1680
+    },
+    "output.weight": {
+     "cos_mean": 0.9998429513948922,
+     "cos_min": 0.9997852165354613,
+     "type": "Q6_K",
+     "bytes_per_row": 4200
+    }
+   },
+   "body_sha256": "6f985b5c4beebd7bf93b95ffda3c076cccdfcf024db1ea5b2ffbbefb876afab1",
+   "quantize": "llama-quantize.exe",
+   "kept_f32": null,
+   "from_f32": "bonsai2_f32.gguf",
+   "trunk_sha256": null,
+   "seconds": 495.0
+  }
+ ]
+}
