@@ -1,0 +1,531 @@
+{
+ "trunk_decode": 60.55,
+ "trunk_decode_mat": {
+  "en-code": 60.6,
+  "ru-code": 60.6,
+  "en-prose": 60.5,
+  "ru-prose": 60.5
+ },
+ "slots": {
+  "V1": {
+   "tail": "Q4_K_M-TQ4_K_Q6_K.gguf",
+   "tau": 2.1774999999999998,
+   "tau_p1": 2.1799999999999997,
+   "tau_p2": 2.175,
+   "decode": 73.9,
+   "decode_valid": true,
+   "per_mat": {
+    "en-code": [
+     2.535,
+     85.45
+    ],
+    "ru-code": [
+     2.295,
+     77.75
+    ],
+    "en-prose": [
+     1.785,
+     61.300000000000004
+    ],
+    "ru-prose": [
+     2.0949999999999998,
+     71.1
+    ]
+   },
+   "wins10": [
+    "en-code",
+    "ru-code",
+    "ru-prose"
+   ],
+   "below_trunk": [
+    [
+     "en-prose",
+     57.7
+    ]
+   ],
+   "pass": true,
+   "size": 2950837984,
+   "facts": {
+    "prod": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "01-up-card1-prod",
+     "engine": "prod",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "11485",
+      "4579"
+     ],
+     "build": [
+      "12345",
+      "2a4daf0e0"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash",
+      "4",
+      "2121.67",
+      "682.03"
+     ]
+    },
+    "unsloth": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "25-up-card1-unsloth",
+     "engine": "unsloth",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "10419",
+      "5645"
+     ],
+     "build": [
+      "12966",
+      "8c5da94e7"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash2",
+      "4",
+      "2121.67",
+      "682.03"
+     ]
+    },
+    "main13304": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "33-up-card1-main13304",
+     "engine": "main13304",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "10885",
+      "5179"
+     ],
+     "build": [
+      "13304",
+      "2dbf557c4"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash2",
+      "4",
+      "2121.67",
+      "682.03"
+     ]
+    }
+   },
+   "lossless": {
+    "near_tie": 2,
+    "mismatch": 0,
+    "log": "03-lossless-card1-prod",
+    "tail": "64, rounds 166) per-position %: 61/39/24/16\r\n[15:27:13] [lossless-pair | ru-prose-2 greedy] 5.1s | prompt=121 completion=400 | text sha12 386bd3117a02 | decode=78.9 t/s | tau=2.38 acceptance=34.6% (drafted 668, rounds 167) per-position %: 62/36/26/15\r\n[15:27:13] IT: драфт в колее: есть (None)\r\nkill supervisor pid 55956\r\nLANE_DEAD\r\n  NEAR-TIE ru-code: общий префикс 1343 симв. (~335 токенов), длины 1688/1692\r\n  NEAR-TIE ru-prose-2: общий префикс 908 симв. (~227 токенов), длины 1672/1677\r\nLOSSLESS: совпало 4/6 ['en-code', 'en-code-2', 'en-prose', 'ru-prose']; почти-ничья 2; ранние расхождения 0\r\n"
+   },
+   "forks": {
+    "unsloth": [
+     [
+      "en-code",
+      104.4,
+      2.84
+     ],
+     [
+      "ru-prose",
+      74.8,
+      1.99
+     ]
+    ],
+    "main13304": [
+     [
+      "en-code",
+      78.2,
+      2.17
+     ],
+     [
+      "ru-prose",
+      59.5,
+      1.64
+     ]
+    ]
+   },
+   "cells": [
+    {
+     "label": "15:27:28] WARMUP ok (budget 32)\r\n[15:27:36] [card1",
+     "material": "en-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 81.9,
+     "tau": 2.42,
+     "acceptance": 35.5,
+     "seconds": 7.3,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:27:44] [card1",
+     "material": "ru-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 73.4,
+     "tau": 2.15,
+     "acceptance": 28.9,
+     "seconds": 8.2,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:27:53] [card1",
+     "material": "en-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 64.9,
+     "tau": 1.89,
+     "acceptance": 22.3,
+     "seconds": 9.2,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:28:01] [card1",
+     "material": "ru-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 76.4,
+     "tau": 2.26,
+     "acceptance": 31.6,
+     "seconds": 7.9,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:28:16] WARMUP ok (budget 32)\r\n[15:28:23] [card1",
+     "material": "en-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 89.0,
+     "tau": 2.65,
+     "acceptance": 41.4,
+     "seconds": 6.7,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:28:30] [card1",
+     "material": "ru-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 82.1,
+     "tau": 2.44,
+     "acceptance": 36.2,
+     "seconds": 7.3,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:28:40] [card1",
+     "material": "en-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 57.7,
+     "tau": 1.68,
+     "acceptance": 16.9,
+     "seconds": 10.4,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:28:50] [card1",
+     "material": "ru-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ4_K_Q6_K.gguf",
+     "kind": "draft",
+     "decode_tps": 65.8,
+     "tau": 1.93,
+     "acceptance": 23.3,
+     "seconds": 9.1,
+     "completion": 600,
+     "sha12": "-"
+    }
+   ]
+  },
+  "V2": {
+   "tail": "Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+   "tau": 2.3775,
+   "tau_p1": 2.37,
+   "tau_p2": 2.385,
+   "decode": 82.99999999999999,
+   "decode_valid": true,
+   "per_mat": {
+    "en-code": [
+     2.765,
+     96.1
+    ],
+    "ru-code": [
+     2.9,
+     99.8
+    ],
+    "en-prose": [
+     1.8399999999999999,
+     65.4
+    ],
+    "ru-prose": [
+     2.005,
+     70.69999999999999
+    ]
+   },
+   "wins10": [
+    "en-code",
+    "ru-code",
+    "ru-prose"
+   ],
+   "below_trunk": [],
+   "pass": true,
+   "size": 2023573248,
+   "facts": {
+    "prod": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "09-up-card2-prod",
+     "engine": "prod",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "11077",
+      "4987"
+     ],
+     "build": [
+      "12345",
+      "2a4daf0e0"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash",
+      "4",
+      "1521.54",
+      "397.85"
+     ]
+    },
+    "unsloth": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "29-up-card2-unsloth",
+     "engine": "unsloth",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "9843",
+      "6221"
+     ],
+     "build": [
+      "12966",
+      "8c5da94e7"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash2",
+      "4",
+      "1521.54",
+      "397.85"
+     ]
+    },
+    "main13304": {
+     "verdict": "VALID",
+     "gates": "G1=ok G2=ok G3=ok G4=ok G5=na G11=ok G12=ok",
+     "log": "37-up-card2-main13304",
+     "engine": "main13304",
+     "offload": [
+      "65/65",
+      "6/6"
+     ],
+     "vram": [
+      "10477",
+      "5587"
+     ],
+     "build": [
+      "13304",
+      "2dbf557c4"
+     ],
+     "window": [
+      "8192"
+     ],
+     "draft": [
+      "draft-dflash2",
+      "4",
+      "1521.54",
+      "397.85"
+     ]
+    }
+   },
+   "lossless": {
+    "near_tie": 2,
+    "mismatch": 0,
+    "log": "11-lossless-card2-prod",
+    "tail": "64, rounds 166) per-position %: 63/36/24/18\r\n[15:30:54] [lossless-pair | ru-prose-2 greedy] 4.8s | prompt=121 completion=400 | text sha12 386bd3117a02 | decode=82.5 t/s | tau=2.41 acceptance=35.3% (drafted 660, rounds 165) per-position %: 64/37/25/16\r\n[15:30:54] IT: драфт в колее: есть (None)\r\nkill supervisor pid 56592\r\nLANE_DEAD\r\n  NEAR-TIE ru-code: общий префикс 1343 симв. (~335 токенов), длины 1688/1692\r\n  NEAR-TIE ru-prose-2: общий префикс 908 симв. (~227 токенов), длины 1672/1677\r\nLOSSLESS: совпало 4/6 ['en-code', 'en-code-2', 'en-prose', 'ru-prose']; почти-ничья 2; ранние расхождения 0\r\n"
+   },
+   "forks": {
+    "unsloth": [
+     [
+      "en-code",
+      84.3,
+      2.14
+     ],
+     [
+      "ru-prose",
+      74.4,
+      1.9
+     ]
+    ],
+    "main13304": [
+     [
+      "en-code",
+      113.2,
+      3.12
+     ],
+     [
+      "ru-prose",
+      75.3,
+      2.02
+     ]
+    ]
+   },
+   "cells": [
+    {
+     "label": "15:31:08] WARMUP ok (budget 32)\r\n[15:31:15] [card2",
+     "material": "en-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 97.0,
+     "tau": 2.79,
+     "acceptance": 44.7,
+     "seconds": 6.2,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:31:21] [card2",
+     "material": "ru-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 96.6,
+     "tau": 2.8,
+     "acceptance": 45.0,
+     "seconds": 6.2,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:31:30] [card2",
+     "material": "en-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 67.9,
+     "tau": 1.92,
+     "acceptance": 23.1,
+     "seconds": 8.8,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:31:38] [card2",
+     "material": "ru-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 69.6,
+     "tau": 1.97,
+     "acceptance": 24.4,
+     "seconds": 8.6,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:31:53] WARMUP ok (budget 32)\r\n[15:32:00] [card2",
+     "material": "en-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 95.2,
+     "tau": 2.74,
+     "acceptance": 43.5,
+     "seconds": 6.3,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:32:06] [card2",
+     "material": "ru-code",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 103.0,
+     "tau": 3.0,
+     "acceptance": 49.9,
+     "seconds": 5.8,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:32:15] [card2",
+     "material": "en-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 62.9,
+     "tau": 1.76,
+     "acceptance": 19.1,
+     "seconds": 9.5,
+     "completion": 600,
+     "sha12": "-"
+    },
+    {
+     "label": "15:32:24] [card2",
+     "material": "ru-prose",
+     "engine": "prod",
+     "card": "DFlash2-Ternary-Bonsai-2-27B-llama.cpp-Q4_K_M-TQ2_K_Q6_K-DV98304.gguf",
+     "kind": "draft",
+     "decode_tps": 71.8,
+     "tau": 2.04,
+     "acceptance": 26.1,
+     "seconds": 8.4,
+     "completion": 600,
+     "sha12": "-"
+    }
+   ]
+  }
+ },
+ "recommended": "V2",
+ "passing": [
+  "V1",
+  "V2"
+ ]
+}

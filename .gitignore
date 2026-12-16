@@ -12,3 +12,4 @@ dist/
 !requirements.txt
 !docs/ladders/*.json
 !card/build.json
+!card/tables.json

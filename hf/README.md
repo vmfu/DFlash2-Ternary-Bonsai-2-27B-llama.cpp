@@ -54,8 +54,8 @@ Not every model tagged *Hadamard* needs an adapted draft. The test is in the GGU
 
 | What the header says | What a borrowing draft sees | Needs this card? |
 |---|---|---|
-| `prism.hadamard.version = 1`, `inverse_weight_names` holds `token_embd.weight`, and `output.weight` is in `weight_names` | rotated embedding rows **and** a folded head | **yes — both tables** (this is how Ternary Bonsai 2 27B stores them; block size 1024) |
-| `prism.hadamard.version = 2` with `tied_output = true` (no `output.weight` in the file) | rotated embedding rows; the head *is* the rotated table | **yes — an embedding table and a head of its own** (the card carries the unwrapped table as both) |
+| `prism.hadamard.version = 1`, `inverse_weight_names` holds `token_embd.weight`, and `output.weight` is in `weight_names` | rotated embedding rows **and** a folded head | **yes — both tables** (block size 1024) |
+| `prism.hadamard.version = 2` with `tied_output = true` (no `output.weight` in the file) | rotated embedding rows; the head *is* the rotated table | **yes — an embedding table and a head of its own**  |
 | only block weights folded (`weight_names` without the tables, no `inverse_weight_names`) | primal tables, usable as they are | no — a stock full-vocabulary draft works |
 
 Fixing only the embedding is not enough on a target of the first kind: the borrowed head stays folded and acceptance stays at zero. The fix lives in the card, never in the engine: the two tensors are optional in the DFlash architecture, so a card that carries them in the primal basis loads on stock llama.cpp and on the builds derived from it.
@@ -97,7 +97,7 @@ Per card, as reported by the server at load time:
 | Full vocabulary (Q4_K + Q6_K) | 1,127 MiB | 995 MiB | 682 MiB | 2122 MiB | 682 MiB |
 | Compact (Q2_K + Q6_K, 98,304 tokens) — recommended | 1,127 MiB | 395 MiB | 398 MiB | **1522 MiB** | 398 MiB |
 
-For reference: the target alone takes 6,966 MiB of VRAM and 341 MiB of host memory of VRAM, and the vendor's MTP head (the `-mtp` files, PQ2_0) adds its own block on top of that.
+For reference: the target alone takes 6,966 MiB of VRAM and 341 MiB of host memory, and the vendor's MTP head (the `-mtp` files, PQ2_0) adds its own block on top of that.
 
 ## Quick start
 
